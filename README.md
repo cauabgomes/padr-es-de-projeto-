@@ -1,1 +1,0 @@
-# projeto-padroes-comportamentais
